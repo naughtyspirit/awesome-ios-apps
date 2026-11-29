@@ -343,6 +343,7 @@ Please see [CONTRIBUTING](https://github.com/naughtyspirit/awesome-ios-apps/blob
 ## Photo &amp; Video
 
 <table border="0">
+    <tr><td width="125px" height="125px"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/87/1b/2e/871b2e59-6e4a-ee7c-8d75-e952cd63bd76/AppIcon-0-1x_U007epad-0-1-85-220-0.png/100x100bb.jpg" width="96px" height="96px" alt="ALink Cleaner icon"/></td><td><h2><a href="https://apps.apple.com/us/app/id6835591117">ALink Cleaner</a></h2><p>Reviews similar photos, duplicates, screenshots and large videos before users choose what to remove.</p></td></tr>
     <tr>
         <td width="125px" height="125px">
             <img src="http://a4.mzstatic.com/us/r30/Purple3/v4/a3/ed/bb/a3edbbfc-4a52-c0f5-50f8-7391055eecb3/icon220x220.png" width="96px" height="96px"/>
